@@ -8,6 +8,10 @@ The official code repository for the second edition of the O'Reilly book *Genera
 
 <img src="img/book_cover.png" width="300px">
 
+## 📝 Attribution
+
+This repository is based on [Generative Deep Learning 2nd Edition](https://github.com/davidADSP/Generative_Deep_Learning_2nd_Edition) by David Foster, licensed under the Apache License 2.0.
+
 ## 📖 Book Chapters
 
 Below is a outline of the book chapters:
